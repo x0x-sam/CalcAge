@@ -8,7 +8,7 @@
 //    let newAge = year - num2;
 //    document.getElementById("outputid").innerText=` your age  ${newAge}`;
 // });
-
+//cccc
 
 function ageCalc(){
    const date = new Date();
